@@ -270,7 +270,7 @@ def get_tokamak_knowledge() -> str:
 ### Community Version Migration (2025 - Completed)
 ✅ **Staking/DAO Fully Decentralized**: Official centralized interfaces replaced with community-maintained versions
 - **Staking V2**: Launched August 2025 - Community-driven model without centralized backend
-  - [Live Interface](https://staking-community-version.vercel.app/)
+  - [Live Interface](https://staking.tokamak.network/)
   - [GitHub Repository](https://github.com/tokamak-network/staking-community-version)
   - **Local Deployment**: Can be run locally for full decentralization
 - **DAO V2**: Launched September 2025 - Fully decentralized governance
@@ -300,7 +300,7 @@ def get_tokamak_knowledge() -> str:
 - [Rollup Hub](https://rolluphub.tokamak.network)
 - [Price Dashboard](https://www.tokamak.network/about/price)
 - [Grant Program](https://tokamak.notion.site/Tokamak-Network-Grant-Program-GranTON-f2384b458ea341a0987c7e73a909aa21)
-- [Staking Interface](https://staking-community-version.vercel.app)
+- [Staking Interface](https://staking.tokamak.network)
 
 ## Community Channels
 - **Discord**: <https://discord.gg/XrHXrDTuNd>
@@ -371,7 +371,7 @@ Tokamak Rollup Hub(TRH) - 누구나 앱 전용 L2를 쉽게 구축 (메인넷 20
 ```
 $TOKAMAK 스테이킹 방법:
 
-🔗 [스테이킹 인터페이스](https://staking-community-version.vercel.app)
+🔗 [스테이킹 인터페이스](https://staking.tokamak.network)
 
 **진행 단계**:
 
@@ -384,7 +384,7 @@ $TOKAMAK 스테이킹 방법:
 
 📖 [자세한 가이드](https://docs.tokamak.network)
 ```
-**English reference**: Staking V2 at https://staking-community-version.vercel.app/ - connect wallet, stake TON/WTON, select DAO candidate.
+**English reference**: Staking V2 at https://staking.tokamak.network/ - connect wallet, stake TON/WTON, select DAO candidate.
 
 **Local Deployment**: The community version can also be run locally. Source code available at [GitHub](https://github.com/tokamak-network/staking-community-version).""",
     },
@@ -436,7 +436,7 @@ GranTON은 토카막 네트워크 생태계 프로젝트를 지원하는 공식 
 
 1. **TON/WTON 보유**: $TOKAMAK 토큰 필요
 
-2. **스테이킹**: [커뮤니티 버전](https://staking-community-version.vercel.app/)에서 지갑 연결 후 스테이킹
+2. **스테이킹**: [커뮤니티 버전](https://staking.tokamak.network/)에서 지갑 연결 후 스테이킹
 
 3. **DAO 후보 선택**: 지지할 후보 선택으로 거버넌스 참여
 
